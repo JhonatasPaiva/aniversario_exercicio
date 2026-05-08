@@ -7,16 +7,17 @@
     text-decoration: none;
     text-align: center;
     white-space: nowrap;
+    border-radius: 10px;
 
 
     &--primary {
-        color: #fff;
-        background-color: variables.$purple;
+        color: #000000;
+        background-color: variables.$amarelo;
     }
 
     @media (max-width: 640px) {
         display: block;
-        width: 100%;
+        width: 50%;
     }
 
     @media (max-width: 1024px) {
